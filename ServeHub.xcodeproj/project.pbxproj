@@ -1,0 +1,436 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A30000000000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* ContentView.swift */; };
+		A30000000000000000000002 /* ServeHubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* ServeHubApp.swift */; };
+		A30000000000000000000003 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* AppState.swift */; };
+		A30000000000000000000004 /* BackendModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* BackendModels.swift */; };
+		A30000000000000000000005 /* Provider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* Provider.swift */; };
+		A30000000000000000000006 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* APIClient.swift */; };
+		A30000000000000000000007 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* DesignSystem.swift */; };
+		A30000000000000000000008 /* StringExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* StringExtensions.swift */; };
+		A30000000000000000000009 /* BookingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* BookingsView.swift */; };
+		A3000000000000000000000A /* BrowseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* BrowseView.swift */; };
+		A3000000000000000000000B /* SearchOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* SearchOverlayView.swift */; };
+		A3000000000000000000000C /* NotificationDropdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* NotificationDropdown.swift */; };
+		A3000000000000000000000D /* BusinessProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* BusinessProfileView.swift */; };
+		A3000000000000000000000E /* CategoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* CategoryView.swift */; };
+		A3000000000000000000000F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* HomeView.swift */; };
+		A30000000000000000000010 /* MapSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* MapSectionView.swift */; };
+		A30000000000000000000011 /* LikedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* LikedView.swift */; };
+		A30000000000000000000012 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* OnboardingView.swift */; };
+		A30000000000000000000013 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* RegisterView.swift */; };
+		A30000000000000000000014 /* AddAddressModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* AddAddressModal.swift */; };
+		A30000000000000000000015 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* EditProfileView.swift */; };
+		A30000000000000000000016 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* ProfileView.swift */; };
+		A30000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* Assets.xcassets */; };
+		A30000000000000000000018 /* BookingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* BookingDetailView.swift */; };
+		A30000000000000000000019 /* DisputesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* DisputesView.swift */; };
+		A3000000000000000000001A /* BookingLiveUpdates.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* BookingLiveUpdates.swift */; };
+		A3000000000000000000001B /* OperationsHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* OperationsHomeView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1000000000000000000001A /* ServeHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ServeHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* ServeHubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServeHubApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000005 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* BackendModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackendModels.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* Provider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Provider.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* StringExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringExtensions.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* BookingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingsView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* BrowseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* SearchOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchOverlayView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* NotificationDropdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDropdown.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* BusinessProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessProfileView.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* CategoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryView.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* MapSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapSectionView.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* LikedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LikedView.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A20000000000000000000015 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* AddAddressModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAddressModal.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		A20000000000000000000018 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* BookingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingDetailView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* DisputesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisputesView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001B /* BookingLiveUpdates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingLiveUpdates.swift; sourceTree = "<group>"; };
+		A2000000000000000000001C /* OperationsHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OperationsHomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* ServeHub */,
+				A10000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000001 /* ServeHub */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000002 /* ServeHubApp.swift */,
+				A20000000000000000000001 /* ContentView.swift */,
+				A20000000000000000000003 /* Info.plist */,
+				A20000000000000000000004 /* Assets.xcassets */,
+				A10000000000000000000004 /* Models */,
+				A10000000000000000000005 /* Services */,
+				A10000000000000000000006 /* Utilities */,
+				A10000000000000000000007 /* Views */,
+			);
+			path = ServeHub;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000001A /* ServeHub.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000005 /* AppState.swift */,
+				A20000000000000000000006 /* BackendModels.swift */,
+				A20000000000000000000007 /* Provider.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000008 /* APIClient.swift */,
+				A2000000000000000000001B /* BookingLiveUpdates.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000006 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000009 /* DesignSystem.swift */,
+				A2000000000000000000000A /* StringExtensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000008 /* Bookings */,
+				A10000000000000000000009 /* Browse */,
+				A1000000000000000000000A /* Components */,
+				A1000000000000000000000B /* Home */,
+				A1000000000000000000000C /* Liked */,
+				A1000000000000000000000D /* Onboarding */,
+				A1000000000000000000000E /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000008 /* Bookings */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000B /* BookingsView.swift */,
+				A20000000000000000000019 /* BookingDetailView.swift */,
+			);
+			path = Bookings;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000009 /* Browse */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* BrowseView.swift */,
+				A2000000000000000000000D /* SearchOverlayView.swift */,
+			);
+			path = Browse;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000E /* NotificationDropdown.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000B /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000F /* BusinessProfileView.swift */,
+				A20000000000000000000010 /* CategoryView.swift */,
+				A20000000000000000000011 /* HomeView.swift */,
+				A20000000000000000000012 /* MapSectionView.swift */,
+				A2000000000000000000001C /* OperationsHomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000C /* Liked */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000013 /* LikedView.swift */,
+			);
+			path = Liked;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000014 /* OnboardingView.swift */,
+				A20000000000000000000015 /* RegisterView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000E /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000016 /* AddAddressModal.swift */,
+				A20000000000000000000017 /* EditProfileView.swift */,
+				A20000000000000000000018 /* ProfileView.swift */,
+				A2000000000000000000001A /* DisputesView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000010 /* ServeHub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000014 /* Build configuration list for PBXNativeTarget "ServeHub" */;
+			buildPhases = (
+				A10000000000000000000017 /* Sources */,
+				A10000000000000000000018 /* Frameworks */,
+				A10000000000000000000019 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ServeHub;
+			productName = ServeHub;
+			productReference = A1000000000000000000001A /* ServeHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000003 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					A10000000000000000000010 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000011 /* Build configuration list for PBXProject "ServeHub" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000000;
+			productRefGroup = A10000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000010 /* ServeHub */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000019 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000000000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000000000000000000001 /* ContentView.swift in Sources */,
+				A30000000000000000000002 /* ServeHubApp.swift in Sources */,
+				A30000000000000000000003 /* AppState.swift in Sources */,
+				A30000000000000000000004 /* BackendModels.swift in Sources */,
+				A30000000000000000000005 /* Provider.swift in Sources */,
+				A30000000000000000000006 /* APIClient.swift in Sources */,
+				A30000000000000000000007 /* DesignSystem.swift in Sources */,
+				A30000000000000000000008 /* StringExtensions.swift in Sources */,
+				A30000000000000000000009 /* BookingsView.swift in Sources */,
+				A3000000000000000000000A /* BrowseView.swift in Sources */,
+				A3000000000000000000000B /* SearchOverlayView.swift in Sources */,
+				A3000000000000000000000C /* NotificationDropdown.swift in Sources */,
+				A3000000000000000000000D /* BusinessProfileView.swift in Sources */,
+				A3000000000000000000000E /* CategoryView.swift in Sources */,
+				A3000000000000000000000F /* HomeView.swift in Sources */,
+				A30000000000000000000010 /* MapSectionView.swift in Sources */,
+				A30000000000000000000011 /* LikedView.swift in Sources */,
+				A30000000000000000000012 /* OnboardingView.swift in Sources */,
+				A30000000000000000000013 /* RegisterView.swift in Sources */,
+				A30000000000000000000014 /* AddAddressModal.swift in Sources */,
+				A30000000000000000000015 /* EditProfileView.swift in Sources */,
+				A30000000000000000000016 /* ProfileView.swift in Sources */,
+				A30000000000000000000018 /* BookingDetailView.swift in Sources */,
+				A30000000000000000000019 /* DisputesView.swift in Sources */,
+				A3000000000000000000001A /* BookingLiveUpdates.swift in Sources */,
+				A3000000000000000000001B /* OperationsHomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ServeHub/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.servehub.demo;
+				PRODUCT_NAME = ServeHub;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ServeHub/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.servehub.demo;
+				PRODUCT_NAME = ServeHub;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000011 /* Build configuration list for PBXProject "ServeHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000012 /* Debug */,
+				A10000000000000000000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000014 /* Build configuration list for PBXNativeTarget "ServeHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000015 /* Debug */,
+				A10000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000003 /* Project object */;
+}
